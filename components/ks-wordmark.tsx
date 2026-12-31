@@ -10,7 +10,7 @@ export function KSWordmark({ className = "", size = "sm" }: KSWordmarkProps) {
     return (
       <span
         aria-label="K.S."
-        className={`-ml-[0.055em] inline-block select-none font-display text-[clamp(6rem,18vw,14.5rem)] leading-[0.84] tracking-[-0.03em] text-ink ${className}`}
+        className={`-ml-[0.055em] inline-block select-none font-display text-[clamp(4.25rem,18vw,14.5rem)] leading-[0.84] tracking-[-0.03em] text-ink ${className}`}
       >
         K.S.
       </span>

@@ -79,7 +79,7 @@ export function ContactSection() {
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
           <a
             href={`mailto:${EMAIL}`}
-            className="inline-flex items-center justify-center gap-3 border border-ink bg-ink px-6 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.14em] text-canvas transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center gap-2.5 border border-ink bg-ink px-4 py-3.5 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-canvas transition-opacity hover:opacity-90 sm:gap-3 sm:px-6 sm:text-xs sm:tracking-[0.14em]"
           >
             <Mail className="h-4 w-4" />
             <span>{EMAIL}</span>

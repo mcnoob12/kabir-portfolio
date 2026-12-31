@@ -57,7 +57,7 @@ export default function Home() {
     <div className="min-h-screen bg-canvas text-ink">
       <RocketSidebar waypoints={WAYPOINTS} />
 
-      <main className="pl-36 sm:pl-48">
+      <main className="pl-11 md:pl-48">
         {/* 01 / Intro */}
         <section
           id="intro"
