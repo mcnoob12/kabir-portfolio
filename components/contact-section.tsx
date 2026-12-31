@@ -138,7 +138,7 @@ export function ContactSection() {
       <footer className="border-t border-line pt-6">
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-center gap-3">
-            <KSWordmark className="h-4 w-auto text-ink" />
+            <KSWordmark size="sm" />
             <span className="font-mono text-xs font-semibold text-muted">
               Kabir Saini · Noida, India
             </span>

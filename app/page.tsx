@@ -74,8 +74,8 @@ export default function Home() {
             {/* Left: Monumental K.S. Wordmark + Name + Tagline */}
             <div className="min-w-0">
               <h1 className="select-none">
-                <span className="sr-only">K.S. — Kabir Saini</span>
-                <KSWordmark className="h-auto w-[clamp(220px,38vw,460px)] text-ink" />
+                <span className="sr-only">KS — Kabir Saini</span>
+                <KSWordmark size="hero" />
               </h1>
 
               <p className="mt-6 font-sans text-2xl font-bold tracking-tight text-ink sm:text-3xl">

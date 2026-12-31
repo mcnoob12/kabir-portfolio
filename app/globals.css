@@ -46,6 +46,14 @@
 #awards { --section-tone: var(--tone-awards); }
 #contact { --section-tone: var(--tone-contact); }
 
+/* Active section global tone (used by sidebar & theme toggle) */
+html[data-section="intro"] { --active-tone: var(--tone-intro); }
+html[data-section="about"] { --active-tone: var(--tone-about); }
+html[data-section="hardware"] { --active-tone: var(--tone-hardware); }
+html[data-section="markets"] { --active-tone: var(--tone-markets); }
+html[data-section="awards"] { --active-tone: var(--tone-awards); }
+html[data-section="contact"] { --active-tone: var(--tone-contact); }
+
 /* Active section heading tones */
 html[data-section="intro"] [data-section-heading="intro"] {
   color: var(--tone-intro);
@@ -78,6 +86,13 @@ html[data-section="contact"] [data-section-heading="contact"] {
 }
 .link-hover:hover {
   color: var(--section-tone, var(--ink));
+}
+.theme-toggle-btn {
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+.theme-toggle-btn:hover {
+  border-color: var(--active-tone, var(--ink));
+  color: var(--active-tone, var(--ink));
 }
 
 @layer base {

@@ -20,7 +20,7 @@ export function ThemeToggle() {
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label={mounted ? `Switch to ${isDark ? "light" : "dark"} mode` : "Toggle theme"}
       title={mounted ? `Switch to ${isDark ? "light" : "dark"} mode` : "Toggle theme"}
-      className="group relative flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface/60 text-ink transition-colors duration-200 hover:border-ink/40 hover:bg-surface focus:outline-none focus-visible:ring-1 focus-visible:ring-ink"
+      className="theme-toggle-btn group relative flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface/60 text-ink hover:bg-surface focus:outline-none focus-visible:ring-1 focus-visible:ring-ink"
     >
       {mounted ? (
         isDark ? (

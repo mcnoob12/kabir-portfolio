@@ -165,7 +165,7 @@ export function RocketSidebar({ waypoints }: RocketSidebarProps) {
           className="inline-flex items-center text-ink transition-opacity hover:opacity-80"
           aria-label="Back to top"
         >
-          <KSWordmark className="h-4 w-auto" />
+          <KSWordmark size="sm" />
         </a>
         <ThemeToggle />
       </div>
